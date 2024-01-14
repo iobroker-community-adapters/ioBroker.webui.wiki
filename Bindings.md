@@ -8,5 +8,8 @@ If they are very simple, like only assigning the direct value, they are stored i
 
 # Properties of the Bindings:
 
-## 
+## objects
+
+Here you could supply a list of objects you'd like to bind to. If you use more then one object in your binding, they need to be seperated via a semicolon(;).
+You could assign a name to your object, with wich you can access it later in the expression or the converter, this is done via prepending the object with the name followed a doublepoint(:). If you don't supply a name, you can still access the object in the expression via __0,__1 where the number is the index starting by 0
 
