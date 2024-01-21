@@ -1,0 +1,20 @@
+# In Bearbeitung
+
+Zum Schreiben von Datenpunkten im ioBroker nutzt webui sogenannte two way binding.
+Zieht man einen ioBroker-Datenpunkt aus dem Objektbaum auf einen Screen wird standardmässig ein Inputfeld mit einem two way Binding angelegt.  Beispiel:
+
+
+<img width="512" alt="twoway_binding_standard" src="https://github.com/iobroker-community-adapters/ioBroker.webui/assets/1595204/db1a2735-036d-43f6-b210-33f4de4b5251">
+
+Bindings werden per default als String behandelt. Handelt es sich beim entsprechenden ioBroker Datenpunpt um eine Zahl (number), so erscheint bei einer Eingabe in dieses Inputfeld eine Meldung im ioBroker Log:
+
+<img width="512" alt="iobroker_meldung" src="https://github.com/iobroker-community-adapters/ioBroker.webui/assets/1595204/39b541ec-9cfe-4ebf-9f29-39024dd026ae">
+
+webui bzw. der ioBroker Webserver versucht eine String-Variable in Datenpunkt vom Typ Zahl zu schreiben.  
+Solange es sich beim Inhalt um eine Zahl handelt, wandelt ioBroker automatisch den String in eine Zahl und alles funktioniert.
+Besser ist es jedoch, wenn man in webui den Typ des Datenpunktes angibt:  
+
+
+<img width="512" alt="type" src="https://github.com/iobroker-community-adapters/ioBroker.webui/assets/1595204/80ad2c94-2842-4ead-abcf-02cee3d8813b">
+
+Hier also den Typ "number" auswählen. Danach gibt es auch keine Meldung mehr im ioBroker Log
