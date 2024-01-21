@@ -18,3 +18,8 @@ Besser ist es jedoch, wenn man in webui den Typ des Datenpunktes angibt:
 <img width="512" alt="type" src="https://github.com/iobroker-community-adapters/ioBroker.webui/assets/1595204/80ad2c94-2842-4ead-abcf-02cee3d8813b">
 
 Hier also den Typ "number" auswählen. Danach gibt es auch keine Meldung mehr im ioBroker Log
+
+Außerdem hat man den weiteren Vorteil das wenn man eine Formula angelegt hat wie zb. 
+![grafik](https://github.com/iobroker-community-adapters/ioBroker.webui/assets/12223261/0dc30e7e-db50-4b5c-a245-4f73f5adee5a)
+auch nur der Zahlenwert übertragen wird. Wie in diesem fall das °C wird nicht mitgeschrieben.
+
