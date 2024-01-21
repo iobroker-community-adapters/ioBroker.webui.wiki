@@ -6,7 +6,7 @@ Zieht man einen ioBroker-Datenpunkt aus dem Objektbaum auf einen Screen wird sta
 
 <img width="512" alt="twoway_binding_standard" src="https://github.com/iobroker-community-adapters/ioBroker.webui/assets/1595204/db1a2735-036d-43f6-b210-33f4de4b5251">
 
-Bindings werden per default als String behandelt. Handelt es sich beim entsprechenden ioBroker Datenpunpt um eine Zahl (number), so erscheint bei einer Eingabe in dieses Inputfeld eine Meldung im ioBroker Log:
+Bindings werden per default als String behandelt. Handelt es sich beim entsprechenden ioBroker Datenpunkt um eine Zahl (number), so erscheint bei einer Eingabe in dieses Inputfeld eine Meldung im ioBroker Log:
 
 <img width="512" alt="iobroker_meldung" src="https://github.com/iobroker-community-adapters/ioBroker.webui/assets/1595204/39b541ec-9cfe-4ebf-9f29-39024dd026ae">
 
