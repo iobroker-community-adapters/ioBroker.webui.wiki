@@ -1,6 +1,8 @@
 # In Bearbeitung
 
 Zum Schreiben von Datenpunkten im ioBroker nutzt webui sogenannte two way binding.
+Beim two way Binding, kann man auch an mehrere Objekte Binden, aber beim schreiben wird bei multi Bindings immer in das erste Objekt geschrieben.
+
 Zieht man einen ioBroker-Datenpunkt aus dem Objektbaum auf einen Screen wird standardmässig ein Inputfeld mit einem two way Binding angelegt.  Beispiel:
 
 
@@ -23,5 +25,11 @@ Außerdem hat man den weiteren Vorteil das wenn man eine Formula angelegt hat wi
 
 ![grafik](https://github.com/iobroker-community-adapters/ioBroker.webui/assets/12223261/0dc30e7e-db50-4b5c-a245-4f73f5adee5a)
 
-Dann wird nur der Zahlenwert übertragen. Wie in diesem fall das °C wird nicht mitgeschrieben.
+Dann wird nur der Zahlenwert übertragen. Wie in diesem fall das °C wird nicht mitgeschrieben. Dies Funktioniert aber auch nur, wenn die Eingabe als Zahl interpretierbar ist.
+
+Für komplexere Funktionen gibt es noch "formula write back", in dieses Feld könnt Ihr eine Expression eingeben, wie mit dem Wert beim zurückschreiben Verfahren wird, bspw:
+
+     value / 10
+
+würde immer den eingegebenen wert durch 10 teilen. 
 
