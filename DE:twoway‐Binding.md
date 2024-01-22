@@ -1,7 +1,7 @@
 # In Bearbeitung
 
 Zum Schreiben von Datenpunkten im ioBroker nutzt webui sogenannte two way binding.
-Beim two way Binding, kann man auch an mehrere Objekte Binden, aber beim schreiben wird bei multi Bindings immer in das erste Objekt geschrieben.
+Beim two way Binding, kann man auch an mehrere Objekte Binden, aber beim schreiben wird bei multi Bindings aber immer in das erste Objekt geschrieben.
 
 Zieht man einen ioBroker-Datenpunkt aus dem Objektbaum auf einen Screen wird standardmässig ein Inputfeld mit einem two way Binding angelegt.  Beispiel:
 
