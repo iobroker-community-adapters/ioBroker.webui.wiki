@@ -26,7 +26,19 @@ Es gibt 3 spezielle Methoden:
 - connectedCallback : wird aufgerufen wenn die instanz dem DOM hinzugefügt wird
 - disconnectedCallback : wird aufgerufen wenn die instanz vom DOM entfernt wird
 
-Um auf ein Event zu reagieren, könnt ihr die normale addEventListener funktion verwenden, besser ist jedoch ihr nutzt
+Aus dem HTML kann auch von events auf javascript methoden verlink werden. Diese müssen dann folgende Signatur haben:
+
+    /**
+    * @param {MouseEvent} event
+    * @param {Element} eventRaisingElement
+    * @param {ShadowRoot} shadowRoot
+    * @param {BaseScreenViewerAndControl} instance
+    */
+    export function methodenname(event, eventRaisingElement, shadowRoot, instance) {
+        
+    }
+
+Um auf ein Event eines elements innerhalb des codes zu reagieren, könnt ihr die normale addEventListener Funktion verwenden, besser ist jedoch ihr nutzt
 
        instance._assignEvent('event-name', () => .... );
 
@@ -45,3 +57,4 @@ erhalten.
 Auch gibt es noch 2 globale objekte:
 
 RUNTIME und IOB. Mit RUNTIME könnt Ihr z.b. Screens oder Dialoge öffnen, und mit IOB mit Iobroker kommunizieren.
+
